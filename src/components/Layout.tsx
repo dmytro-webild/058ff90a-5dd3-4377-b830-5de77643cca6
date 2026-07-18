@@ -10,8 +10,8 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarFloatingLogo
-                  logo="Joseph Alexander"
-                  logoImageSrc="https://storage.googleapis.com/webild/default/templates/creative-portfolio/avatar.webp"
+                  logo="Bernardo Kayuá"
+                  logoImageSrc="https://storage.googleapis.com/webild/users/user_3FXPlZwKL1lDcarkDOTdJ8MCU2f/uploaded-1784351059790-k3uocu59.jpg"
                   navItems={[
                     { name: "Work", href: "#work" },
                     { name: "About", href: "#about" },
@@ -25,7 +25,7 @@ export default function Layout() {
       </main>
       <FooterMinimal
                 brand="Alexander"
-                copyright="© 2026 Joseph Alexander. All rights reserved."
+                copyright="© 2026 Bernardo Kayuá. All rights reserved."
                 socialLinks={[
                   { icon: "Twitter", href: "#" },
                   { icon: "Linkedin", href: "#" },
