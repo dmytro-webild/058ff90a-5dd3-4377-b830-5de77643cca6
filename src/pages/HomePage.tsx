@@ -14,8 +14,8 @@ export default function HomePage() {
   return (
 <StyleProvider siteBackground="none" heroBackground="none" buttonVariant="stagger">
         <LoaderReveal
-          imageSrc="https://storage.googleapis.com/webild/default/templates/creative-portfolio/avatar.webp"
-          title="Joseph Alexander"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3FXPlZwKL1lDcarkDOTdJ8MCU2f/uploaded-1784351059790-k3uocu59.jpg"
+          title="Joseph "
         />
 
         <SiteBackgroundSlot />
@@ -32,7 +32,7 @@ export default function HomePage() {
         <HeroWorkScrollStack
           textAnimation="fade"
           heroAnimationDelay={4}
-          tag="1 spot left this month"
+          tag="Resta apenas 1 vaga este mês."
           title="Design that"
           titleHighlight="commands attention."
           description="Design engineered for performance, not just aesthetics."
@@ -40,7 +40,7 @@ export default function HomePage() {
           primaryButton={{
             text: "Book a call with me",
             href: "#contact",
-            avatarSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/avatar.webp",
+            avatarSrc: "https://storage.googleapis.com/webild/users/user_3FXPlZwKL1lDcarkDOTdJ8MCU2f/uploaded-1784351059790-k3uocu59.jpg",
             avatarLabel: "You",
           }}
           sectionTag="Selected Work"
@@ -50,20 +50,20 @@ export default function HomePage() {
             {
               title: "HydroFlow Product Launch",
               description: "Beverage brand shoot. Every frame engineered to sell.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/screen-1.webp",
-              tag: "Product Shot",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3FXPlZwKL1lDcarkDOTdJ8MCU2f/uploaded-1784351291882-pn045cvf.png",
+              tag: "UX/UI Mobile ",
             },
             {
               title: "Webild Athlete Campaign",
               description: "Sports tech shoot. Wearables captured in raw motion.",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/screen-2.webp",
-              tag: "Photography",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3FXPlZwKL1lDcarkDOTdJ8MCU2f/uploaded-1784351425815-1cy9wrrc.png",
+              tag: "Software",
             },
             {
               title: "Maru Residence",
               description: "Architectural interior shoot. Minimal compositions.",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/screen-3.webp",
-              tag: "Interior Design",
+              tag: "AI Agent",
             },
           ]}
           secondaryButton={{ text: "View all my projects", href: "#" }}
@@ -84,11 +84,13 @@ export default function HomePage() {
             textAnimation="fade"
             tag="About"
             quote="I don't design to decorate — I design to solve. Sharp, intentional work that moves brands forward."
-            author="Joseph Alexander"
-            role="Independent Designer"
-            imageSrc="https://storage.googleapis.com/webild/default/templates/creative-portfolio/avatar.webp"
+            author="Joseph "
+            role="Growth Strategist"
+            imageSrc="https://storage.googleapis.com/webild/users/user_3FXPlZwKL1lDcarkDOTdJ8MCU2f/uploaded-1784351059790-k3uocu59.jpg"
             socialLinks={[
-              { icon: "Twitter", label: "Twitter", href: "#" },
+              { icon: "TikTok
+", label: "TikTok
+", href: "#" },
               { icon: "Linkedin", label: "LinkedIn", href: "#" },
               { icon: "Instagram", label: "Instagram", href: "#" },
             ]}
@@ -98,19 +100,19 @@ export default function HomePage() {
         <div id="services" data-section="services">
           <FeaturesBentoGridCta
             textAnimation="fade"
-            tag="Services"
+            tag="Serviços"
             title="What I Bring to the Table"
             description="End-to-end creative services designed to make your brand impossible to ignore — from the first frame to the final pixel."
             features={[
-              { title: "Photography", description: "Art-directed shoots that capture your brand's personality. Every image is color-graded and built to stop the scroll.", imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/photography.webp" },
+              { title: "Software", description: "Art-directed shoots that capture your brand's personality. Every image is color-graded and built to stop the scroll.", imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/photography.webp" },
               { title: "Product Design", description: "User-centered interfaces for apps and SaaS products. From wireframe to pixel-perfect UI — intuitive experiences that keep users coming back.", imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/product-design.webp" },
               { title: "Website", description: "Conversion-focused websites that look sharp and perform. Clean layouts, strategic CTAs, and responsive design that turns traffic into revenue.", imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/website.webp" },
-              { title: "Videos", description: "Brand films and product videos engineered for engagement. Story-driven visuals that convert viewers into customers.", imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/videos.webp" },
+              { title: "AI Agents", description: "Brand films and product videos engineered for engagement. Story-driven visuals that convert viewers into customers.", imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/videos.webp" },
             ]}
             ctaButton={{
               text: "Book a call with me",
               href: "#contact",
-              avatarSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/avatar.webp",
+              avatarSrc: "https://storage.googleapis.com/webild/users/user_3FXPlZwKL1lDcarkDOTdJ8MCU2f/uploaded-1784351059790-k3uocu59.jpg",
               avatarLabel: "You",
             }}
           />
@@ -160,7 +162,7 @@ export default function HomePage() {
             },
           ]}
           cta={{
-            imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/avatar.webp",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3FXPlZwKL1lDcarkDOTdJ8MCU2f/uploaded-1784351059790-k3uocu59.jpg",
             name: "More questions? Reach out anytime.",
             role: "joseph@alexandercreative.com",
             buttonText: "Book a call",
